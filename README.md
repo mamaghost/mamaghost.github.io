@@ -11,6 +11,7 @@ GEO 对外服务的静态站，托管于 GitHub Pages：https://mamaghost.github
 - `articles/brand-fact-card.html` — D6「品牌事实卡是什么？一张卡让 AI 说对你的公司」（定义类），十字段 + Marco 示例 + 空白模板，Article + FAQPage 结构化数据。
 - `articles/ai-ranking-guarantee.html` — J1「保证 AI 排名的，都是骗局」（判断类），四变量 + 四种文字游戏 + 买方五问，Article + FAQPage 结构化数据。
 - `articles/450-sampling.html` — M1「450 条采样怎么做：30 问 × 5 平台 × 3 次」（方法类），问题选择 + 四指标算法 + 原始样本全交，Article + FAQPage 结构化数据。
+- `articles/entity-consistency.html` — D3「什么是实体一致性？为什么公司名三处打架，AI 就不认你」（定义类），四处打架 + 自查表 + 引用准确率验收，Article + FAQPage 结构化数据。本地已备、未推送上线。
 - `articles/not-found-in-ai.html` — Q2「我们公司在 AI 里搜不到，怎么办？」（问答类），三种搜不到 + 自查五步 + 修复顺序，Article + FAQPage 结构化数据。
 - `robots.txt`、`sitemap.xml`（含首页、about.html 与文章页）、`llms.txt`（含实体页、一句话身份与文章）。
 

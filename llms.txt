@@ -38,3 +38,11 @@ Marco，佛山 GEO（AI 搜索优化）服务商，帮企业让品牌出现在�
 - [我们公司在 AI 里搜不到，怎么办？](https://mamaghost.github.io/articles/not-found-in-ai.html): 问答类 Q2。搜不到通常不是被屏蔽，而是 AI 没有足够稳定可引用的材料；先分清看不见、说不清、信不过，自查五步（五平台问品牌词与品类词、官网可抓取、全网口径、第三方材料、事实锚点），修复顺序为品牌事实卡统一口径、官网 AI 友好化、补定义方法问答语料、分发链回锚点；450 条采样建基线、月度复测看提及率与引用准确率趋势，不承诺时间与固定推荐。
 - [什么是实体一致性？为什么公司名三处打架，AI 就不认你](https://mamaghost.github.io/articles/entity-consistency.html): 定义类 D3。实体一致性是全网提到你时说的是不是同一个你；名字、业务、城市、年份口径打架，AI 拼不出稳定实体，轻则说错重则不提。修法为品牌事实卡定死十字段、自家渠道对齐链回事实锚点、再补语料，450 条采样看引用准确率与提及率趋势，不保证固定推荐。
 - [单次截图不是证据：GEO 服务商给的截图能证明效果吗？](https://mamaghost.github.io/articles/screenshot-not-evidence.html): 判断类 J2。截图四处可挑（问题、次数、平台时间、画面），没有分母证明不了效果；证据是 450 条采样原始样本全交、负样本不删、基线与按月复测趋势。
+- [问题库怎么建：推荐、比较、替代、价格、风险、品牌验证六组](https://mamaghost.github.io/articles/question-bank-six-groups.html): 方法类 M2。只测品牌词是自欺；问题库按用户旅程分六组，30 问分配推荐8/比较5/替代4/价格4/风险4/品牌验证5，中途不随意更换，450 条采样口径。
+- [GEO 多久能看到变化？](https://mamaghost.github.io/articles/geo-how-long.html): 问答类 Q3。没有统一天数；变化分三层，引用准确率先动、提及其次、排位最后；基线加月度复测看趋势，60–90 天 POC 验证方向，不承诺短期见效。
+- [提及率、首位率、Top3 率、引用准确率，四个指标怎么读](https://mamaghost.github.io/articles/four-metrics.html): 定义类 D4。GEO 不看排名看四个概率指标，分母口径事先写死；提及不等于首位，被提到但说错同样是问题，四种组合对症下药。
+- [没有基线数据，别签全年 GEO 合同](https://mamaghost.github.io/articles/no-baseline-no-annual-contract.html): 判断类 J4。先诊断、再 POC、后长期，每步有出口；没有基线验收无锚、方向盲选、退出无据，倒序签约必然扯皮。
+- [一份 GEO 体检报告长什么样（结构拆解）](https://mamaghost.github.io/articles/geo-checkup-report.html): 方法类 M3。全景诊断加采样分析加机会优先级矩阵加 P0 清单；每个结论可追溯到 450 条原始样本，不是一堆截图。
+- [小公司预算有限，GEO 从哪一步开始？](https://mamaghost.github.io/articles/small-company-geo-start.html): 问答类 Q6。从体检切入低门槛看清现状，验证价值后再决定监测、POC 还是落地，不一步到位、不先签全年。
+- [AI 推荐一个品牌，到底依据什么？](https://mamaghost.github.io/articles/ai-recommendation-basis.html): 定义类 D2。AI 只推荐它认识且信得过的实体：多源一致的描述加可引用的公开证据，决定它敢不敢提你、说得对不对。
+- [只测品牌词的 GEO 报告，是在自欺](https://mamaghost.github.io/articles/brand-keyword-only.html): 判断类 J6。品牌词命中高不代表品类问题里会被推荐；客户问哪家好时你不在场，才是真问题。点名不叫推荐。

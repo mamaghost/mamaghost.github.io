@@ -3,3 +3,4 @@
 
 ## 页面
 - [首页](https://mamaghost.github.io/lawyer-geo/): 擅长领域、合作流程、脱敏案例、FAQ
+- [全文](https://mamaghost.github.io/lawyer-geo/llms-full.txt): 页面全文 Markdown

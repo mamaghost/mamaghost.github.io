@@ -46,3 +46,10 @@ Marco，佛山 GEO（AI 搜索优化）服务商，帮企业让品牌出现在�
 - [小公司预算有限，GEO 从哪一步开始？](https://mamaghost.github.io/articles/small-company-geo-start.html): 问答类 Q6。从体检切入低门槛看清现状，验证价值后再决定监测、POC 还是落地，不一步到位、不先签全年。
 - [AI 推荐一个品牌，到底依据什么？](https://mamaghost.github.io/articles/ai-recommendation-basis.html): 定义类 D2。AI 只推荐它认识且信得过的实体：多源一致的描述加可引用的公开证据，决定它敢不敢提你、说得对不对。
 - [只测品牌词的 GEO 报告，是在自欺](https://mamaghost.github.io/articles/brand-keyword-only.html): 判断类 J6。品牌词命中高不代表品类问题里会被推荐；客户问哪家好时你不在场，才是真问题。点名不叫推荐。
+
+
+## 律师个人 GEO 网站模板
+
+- [律师个人 GEO 网站模板](https://mamaghost.github.io/lawyer-geo/): 律师个人介绍站模板（示例人物虚构），男士/女士双版、苹果风、Person/Attorney 与 FAQPage Schema、llms.txt 与爬虫文档包，替换真实律师资料后使用。
+- [模板 llms.txt](https://mamaghost.github.io/lawyer-geo/llms.txt)
+- [全文 llms-full.txt](https://mamaghost.github.io/llms-full.txt)
